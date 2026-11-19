@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Good Company is independent streetwear for the streets we call home. Shop small-run tees, hoodies, and sweats."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Good Company — Made for around here</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>INDEPENDENT BY NATURE. LOCAL BY DESIGN.</span>
+      <span class="announcement-note">Free shipping on orders over 900 EGP</span>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Good Company home">
+        good<span class="wordmark-dot">.</span>company
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#shop" data-nav-category="All">Shop all</a>
+        <a href="#shop" data-nav-category="Tees">Tees</a>
+        <a href="#shop" data-nav-category="Hoodies">Hoodies</a>
+        <a href="#about">Our thing</a>
+      </nav>
+      <div class="header-actions">
+        <span class="local-tag"><span aria-hidden="true">✳</span> YOUR LOCAL FAVORITE</span>
+        <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping bag">
+          BAG <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star">✳</span> GOOD THINGS HAPPEN AROUND HERE</p>
+          <h1 id="hero-title">A little local.<br />A lot of <span>character.</span></h1>
+          <p class="hero-description">
+            Everyday pieces for wherever you’re from and wherever you’re headed.
+            Made with care. Worn on repeat.
+          </p>
+          <a class="button button-dark" href="#shop">FIND YOUR EVERYDAY <span aria-hidden="true">↗</span></a>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span><span>+</span></div>
+            <p><strong>Good company, good people.</strong><br />Worn by the neighborhood.</p>
+          </div>
+          <span class="hero-sticker" aria-label="Made for here">MADE<br />FOR<br /><span>HERE</span></span>
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+            alt="Friends in casual everyday streetwear"
+          />
+          <div class="hero-image-label">          <span>THE EVERYWHERE COLLECTION</span><span>VOL. 01 — 2026</span></div>
+        </div>
+        <div class="hero-side-note">BUILT FOR YOUR BLOCK <span>✳</span> NOT THE BOARDROOM</div>
+      </section>
+
+      <div class="ticker" aria-label="Independent, comfortable, made for around here">
+        <div class="ticker-track" aria-hidden="true">
+          <span>INDEPENDENT SINCE DAY ONE</span><b>✳</b><span>GOOD FITS, GOOD PEOPLE</span><b>✳</b>
+          <span>MADE FOR AROUND HERE</span><b>✳</b><span>INDEPENDENT SINCE DAY ONE</span><b>✳</b>
+          <span>GOOD FITS, GOOD PEOPLE</span><b>✳</b><span>MADE FOR AROUND HERE</span><b>✳</b>
+        </div>
+      </div>
+
+      <section class="shop-section section-wrap" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-star">✳</span> SMALL RUNS. BIG ROTATION.</p>
+            <h2>The good stuff<span class="heading-period">.</span></h2>
+          </div>
+          <p class="section-intro">The pieces you reach for before<br />you’ve even had your coffee.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products">
+            <button class="filter-button active" type="button" data-filter="All">ALL PIECES <span>06</span></button>
+            <button class="filter-button" type="button" data-filter="Tees">TEES</button>
+            <button class="filter-button" type="button" data-filter="Hoodies">HOODIES</button>
+            <button class="filter-button" type="button" data-filter="Sweats">SWEATS</button>
+          </div>
+          <span class="sort-label">A FEW OF OUR FAVORITES <span aria-hidden="true">↘</span></span>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="shop-bottom">
+          <p>GOOD PIECES TAKE YOU PLACES.</p>
+          <a href="#about">GET TO KNOW US <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="manifesto" id="about">
+        <div class="manifesto-topline"><span>01 — OUR THING</span><span>A NOTE FROM THE NEIGHBORHOOD</span></div>
+        <div class="manifesto-content">
+          <p class="manifesto-mark" aria-hidden="true">gc<span>✳</span></p>
+          <h2>Not from everywhere.<br /><span>From somewhere.</span></h2>
+          <div class="manifesto-bottom">
+            <p>We think the best things start close to home. Good Company is a small, independent label making everyday staples for the places—and the people—that make us who we are.</p>
+            <a class="button button-light" href="#shop">GET TO KNOW THE COLLECTION <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="values-strip" aria-label="Our values">
+        <div><span class="value-icon">✳</span><p><strong>Small by choice</strong><br />Thoughtful runs, not mountains of stock.</p></div>
+        <div><span class="value-icon">↗</span><p><strong>Made for real life</strong><br />Easy fits you’ll wear into the ground.</p></div>
+        <div><span class="value-icon">♡</span><p><strong>Good people first</strong><br />Always, in everything we do.</p></div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow"><span class="eyebrow-star">✳</span> A GOOD THING IN YOUR INBOX</p>
+        <h2>Stay in the know.<br /><span>Stay close to home.</span></h2>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="sr-only" for="email">Your email address</label>
+          <input id="email" name="email" type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Sign up for the newsletter">COUNT ME IN <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="newsletter-note" id="newsletter-note">The occasional good thing. No noise.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#">good<span class="wordmark-dot">.</span>company</a>
+      <p>INDEPENDENTLY YOURS. ✳</p>
+      <div class="footer-links"><a href="#shop">SHOP</a><a href="#about">OUR THING</a><a href="mailto:hello@goodcompany.example">SAY HELLO</a></div>
+      <span class="copyright">© GOOD COMPANY 2026</span>
+    </footer>
+
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="cart-header">
+        <div><p class="eyebrow">YOUR GOOD STUFF</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div>
+        <button class="close-cart" id="close-cart" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-subtotal"><span>SUBTOTAL</span><strong id="cart-subtotal">0 EGP</strong></div>
+        <p>Shipping and any applicable taxes calculated at checkout.</p>
+        <button class="button button-dark checkout-button" id="checkout-button" type="button">CHECK OUT <span aria-hidden="true">↗</span></button>
+      </div>
+    </aside>
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <form class="checkout-form" id="checkout-form">
+        <div class="checkout-heading">
+          <div>
+            <p class="eyebrow">ALMOST YOURS</p>
+            <h2 id="checkout-title">Delivery details</h2>
+          </div>
+          <button class="close-cart" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+        </div>
+        <p class="checkout-intro">We’ll use these details to deliver your order and contact you about it.</p>
+        <label for="checkout-name">Full name</label>
+        <input id="checkout-name" name="name" autocomplete="name" maxlength="100" required />
+        <label for="checkout-email">Email address</label>
+        <input id="checkout-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+        <label for="checkout-phone">Mobile number</label>
+        <input id="checkout-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required />
+        <label for="checkout-apartment">Apartment / floor</label>
+        <input id="checkout-apartment" name="apartment" autocomplete="address-line2" maxlength="80" required />
+        <label for="checkout-address">Delivery address</label>
+        <textarea id="checkout-address" name="address" autocomplete="street-address" maxlength="300" rows="3" required></textarea>
+        <fieldset class="payment-options">
+          <legend>Payment method</legend>
+          <label class="payment-option">
+            <input type="radio" name="paymentMethod" value="cash_on_delivery" checked />
+            <span>Cash on delivery</span>
+          </label>
+          <label class="payment-option payment-unavailable">
+            <input type="radio" name="paymentMethod" value="visa" disabled />
+            <span>Visa — card payments are not set up yet</span>
+          </label>
+        </fieldset>
+        <p class="checkout-error" id="checkout-error" role="alert"></p>
+        <button class="button button-dark checkout-submit" id="place-order-button" type="submit">
+          PLACE COD ORDER <span aria-hidden="true">↗</span>
+        </button>
+      </form>
+      <div class="checkout-success" id="checkout-success" hidden>
+        <p class="eyebrow">ORDER RECEIVED</p>
+        <h2>Thanks for your order.</h2>
+        <p id="checkout-confirmation"></p>
+        <button class="button button-dark" id="finish-checkout" type="button">CONTINUE SHOPPING</button>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
